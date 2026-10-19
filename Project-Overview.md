@@ -1,7 +1,7 @@
 # Project Title
 Guest Sign-In for the NGC Convention
 # Project Purpose
-To allow guests to sign into events they have got a ticket for
+To allow guests to sign into events they have a ticket for
 # Target Users
 People who are interested in technology and signed up for the events
 # Main Features
