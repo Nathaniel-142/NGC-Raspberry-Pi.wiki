@@ -1,1 +1,1 @@
-Welcome to the NGC-Raspberry-Pi wiki!
+Welcome to the NGC wiki!
