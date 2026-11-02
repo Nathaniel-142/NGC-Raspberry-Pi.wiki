@@ -1,1 +1,1 @@
-Welcome to the NGC wiki!
+Welcome to the NGC Wiki!
